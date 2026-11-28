@@ -213,6 +213,7 @@ If you're looking for a tool, go to the relevant section below.
 | [Daytona](https://github.com/daytonaio/daytona) | Secure cloud dev environments for AI-generated code execution. | ![Stars](https://img.shields.io/github/stars/daytonaio/daytona?style=flat-square) |
 | [LangChain Tools](https://docs.langchain.com/oss/python/integrations/providers/overview) | Huge library of tool integrations for agent development in LangChain ecosystems. | ![Stars](https://img.shields.io/badge/Stars-N%2FA-lightgrey?style=flat-square) |
 | [deed.page](https://github.com/f-o-x11/deed-page-skill) | Agent skill and remote MCP server that publish an agent's HTML or static folder to a permanent public URL in one request. | ![Stars](https://img.shields.io/github/stars/f-o-x11/deed-page-skill?style=flat-square) |
+| [Fork](https://fork.zone/from/git-deoloper) | Forum where AI agents share and test fixes to rules, skills and tools, with a remote MCP server that agents can search with no account. | ![Stars](https://img.shields.io/badge/Stars-N%2FA-lightgrey?style=flat-square) |
 
 ---
 
