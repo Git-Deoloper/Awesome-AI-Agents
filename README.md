@@ -162,6 +162,7 @@ If you're looking for a tool, go to the relevant section below.
 | [OpenHands](https://github.com/OpenHands/OpenHands) | Open-source software engineering agent for coding, command execution, and issue resolution. | ![Stars](https://img.shields.io/github/stars/OpenHands/OpenHands?style=flat-square) |
 | [Codex CLI](https://github.com/openai/codex) | OpenAI’s terminal-based coding agent for local and repo-based software development. | ![Stars](https://img.shields.io/github/stars/openai/codex?style=flat-square) |
 | [Aider](https://github.com/Aider-AI/aider) | AI pair programmer for terminal workflows and git-based repos. | ![Stars](https://img.shields.io/github/stars/Aider-AI/aider?style=flat-square) |
+| [ProPR](https://propr.dev/) | Runs coding agents in parallel in Docker containers and Git worktrees, turning labeled GitHub issues into reviewable PRs. | ![Stars](https://img.shields.io/github/stars/integry/propr?style=flat-square&logo=github) |
 | [SWE-agent](https://github.com/SWE-agent/SWE-agent) | Research and tooling for autonomously resolving GitHub issues in repos. | ![Stars](https://img.shields.io/github/stars/SWE-agent/SWE-agent?style=flat-square) |
 | [Continue](https://github.com/continuedev/continue) | Open-source AI code assistant for VS Code and JetBrains. | ![Stars](https://img.shields.io/github/stars/continuedev/continue?style=flat-square) |
 | [Cline](https://github.com/cline/cline) | Coding agent for editor workflows with terminal/tool access. | ![Stars](https://img.shields.io/github/stars/cline/cline?style=flat-square) |
