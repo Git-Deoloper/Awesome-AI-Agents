@@ -269,6 +269,7 @@ If you're looking for a tool, go to the relevant section below.
 | [Arize Phoenix](https://github.com/Arize-ai/phoenix) | Observability for LLM apps and retrieval pipelines. | ![Stars](https://img.shields.io/github/stars/Arize-ai/phoenix?style=flat-square) |
 | [Guardrails AI](https://github.com/guardrails-ai/guardrails) | Validation and safety tooling for structured outputs and agent behavior. | ![Stars](https://img.shields.io/github/stars/guardrails-ai/guardrails?style=flat-square) |
 | [Promptfoo](https://github.com/promptfoo/promptfoo) | LLM evaluation, benchmark, and prompt testing framework. | ![Stars](https://img.shields.io/github/stars/promptfoo/promptfoo?style=flat-square) |
+| [AGI-X](https://github.com/m92523253-svg/AGI-x) | Experimental agent research platform with bounded execution, persistent state, and reproducible task evaluations; not a claim of AGI. | ![Stars](https://img.shields.io/github/stars/m92523253-svg/AGI-x?style=flat-square) |
 
 ---
 
