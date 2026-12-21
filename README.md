@@ -66,6 +66,7 @@ If you're looking for a tool, go to the relevant section below.
 - [OpenHands](https://github.com/OpenHands/OpenHands)
 - [Codex CLI](https://github.com/openai/codex)
 - [Aider](https://github.com/Aider-AI/aider)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Browser and computer-use tools
 - [Browser Use](https://github.com/browser-use/browser-use)
