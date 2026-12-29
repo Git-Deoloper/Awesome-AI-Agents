@@ -265,6 +265,7 @@ If you're looking for a tool, go to the relevant section below.
 |------|-------------|-------|
 | [Langfuse](https://github.com/langfuse/langfuse) | LLM observability and tracing platform for agent workflows and prompts. | ![Stars](https://img.shields.io/github/stars/langfuse/langfuse?style=flat-square) |
 | [Helicone](https://github.com/Helicone/helicone) | Logging and monitoring stack for LLM and agent usage. | ![Stars](https://img.shields.io/github/stars/Helicone/helicone?style=flat-square) |
+| [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) | Group workflow steps and measurement receipts in n8n and compare runs with the same mission identifier. | ![Stars](https://img.shields.io/github/stars/neomundi-io/n8n-nodes-neomundi?style=flat-square&logo=github) |
 | [OpenTelemetry](https://opentelemetry.io/) | Vendor-neutral observability specifications and instrumentation; not an agent-specific SDK. | ![Stars](https://img.shields.io/badge/Stars-N%2FA-lightgrey?style=flat-square) |
 | [Arize Phoenix](https://github.com/Arize-ai/phoenix) | Observability for LLM apps and retrieval pipelines. | ![Stars](https://img.shields.io/github/stars/Arize-ai/phoenix?style=flat-square) |
 | [Guardrails AI](https://github.com/guardrails-ai/guardrails) | Validation and safety tooling for structured outputs and agent behavior. | ![Stars](https://img.shields.io/github/stars/guardrails-ai/guardrails?style=flat-square) |
