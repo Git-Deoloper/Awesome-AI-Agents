@@ -232,6 +232,7 @@ If you're looking for a tool, go to the relevant section below.
 | [LangMem](https://github.com/langchain-ai/langmem) | Memory management layer built for persistent agent experiences. | ![Stars](https://img.shields.io/github/stars/langchain-ai/langmem?style=flat-square) |
 | [Cognee](https://github.com/topoteretes/cognee) | Memory and knowledge engine for AI apps using structured knowledge layers. | ![Stars](https://img.shields.io/github/stars/topoteretes/cognee?style=flat-square) |
 | [Ragflow](https://github.com/infiniflow/ragflow) | Open-source RAG engine for data-aware, memory-rich AI systems. | ![Stars](https://img.shields.io/github/stars/infiniflow/ragflow?style=flat-square) |
+| [Shared Brain](https://github.com/hanbingxiao618/shared-brain) | Zero-dependency multi-AI kit: shared memory, ticket ledger, dispatch queue, model-pool router. Plain-text, no public ports. | ![Stars](https://img.shields.io/github/stars/hanbingxiao618/shared-brain?style=flat-square&logo=github) |
 
 ---
 
