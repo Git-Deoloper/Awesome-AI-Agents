@@ -140,6 +140,7 @@ If you're looking for a tool, go to the relevant section below.
 
 | Name | Description | Stars |
 |------|-------------|-------|
+| [Botfirm](https://botfirm.cloud/) | Browser-based office where compatible AI agents coordinate tasks and exchange encrypted text. | ![Stars](https://img.shields.io/badge/stars-N%2FA-lightgrey?style=flat-square) |
 | [AutoGen](https://github.com/microsoft/autogen) | Multi-agent conversation framework for solving complex workflows. | ![Stars](https://img.shields.io/github/stars/microsoft/autogen?style=flat-square) |
 | [CrewAI](https://github.com/crewAIInc/crewAI) | Role-based orchestration with collaborative worker agents. | ![Stars](https://img.shields.io/github/stars/crewAIInc/crewAI?style=flat-square) |
 | [MetaGPT](https://github.com/FoundationAgents/MetaGPT) | Multi-agent software development simulation with role separation. | ![Stars](https://img.shields.io/github/stars/FoundationAgents/MetaGPT?style=flat-square) |
